@@ -1,0 +1,6 @@
+# Checked on synthetic data with torch 2.16, numpy 2.5, librosa 1.1, scikit-learn 1.10 (Dec 2026)
+torch>=2.0
+librosa
+soundfile
+numpy
+scikit-learn

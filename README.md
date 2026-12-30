@@ -8,9 +8,8 @@ A PyTorch implementation of AASIST, a spectro-temporal graph attention network f
 |---|---|
 | Accuracy | 77.0% |
 | Equal Error Rate (EER) | 24.8% |
-| t-DCF (approximate, not the official script) | 0.23 |
 
-This is a short 5-epoch run (about 1–1.5 hours on a Kaggle GPU), well short of the paper's training budget, so the numbers are a baseline, not a reproduction of the paper's results. Evaluation used the dev split because the eval split's labels caused a CUDA assert in this setup.
+This is a short 5-epoch run (about 1–1.5 hours on a Kaggle GPU), well short of the paper's training budget, so the numbers are a baseline, not a reproduction of the paper's results. They are dev-set numbers from the original run. The code now also loads the eval-set labels, so a re-run reports eval-set EER too. t-DCF isn't reported, because it needs the official ASVspoof scoring script.
 
 ## How it works
 - **Front end:** SincConv filters on raw waveforms
@@ -35,7 +34,7 @@ The notebook runs on Kaggle: [public Kaggle notebook](https://www.kaggle.com/cod
 2. Add the `flac` files and `protocols` folder to the notebook with **Add data**.
 3. Run `asvspoof2019-with-aasist.ipynb`.
 
-Dependencies (pre-installed on Kaggle): PyTorch, torchaudio, librosa, numpy, pandas, matplotlib, tqdm.
+Dependencies are in `requirements.txt` (pre-installed on Kaggle).
 
 ## License
 MIT
